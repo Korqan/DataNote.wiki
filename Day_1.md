@@ -1,0 +1,1 @@
+安装linux虚拟机，配置hadooop
