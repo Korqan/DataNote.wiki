@@ -1,5 +1,5 @@
-##安装linux虚拟机，配置hadooop
-##修改hostname:
+# 安装linux虚拟机，配置hadooop
+## 修改hostname:
 - vi hostnamectl set-hostname hadoop-node-01
 - vi /etc/hosts
 127.0.0.1   hadoop-noe-01
@@ -20,3 +20,12 @@
 ## linux安卓rz sz 
 - yum install lrzsz
 - rz 从win 到 linux  sz 反之
+
+## 配置JDK
+- rz jdk 
+- 解压： tar -zxvf jdk-8u````.tar.gz
+- 修改配置文件 vi /etc/profile
+- JAVA_HOME=/export/servers/jdk1.8.0_161    CLASSPATH=.:$JAVA_HOME/lib.tools.jar    PATH=$JAVA_HOME/bin:$PATH
+- export JAVA_HOME CLASSPATH PATH
+- 重载： source /etc/profile
+- 验证： java -version
