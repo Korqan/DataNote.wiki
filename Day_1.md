@@ -29,3 +29,7 @@
 - export JAVA_HOME CLASSPATH PATH
 - 重载： source /etc/profile
 - 验证： java -version
+
+## 端口
+- netstat -ntlp
+
