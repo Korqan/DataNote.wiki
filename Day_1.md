@@ -32,4 +32,6 @@
 
 ## 端口
 - netstat -ntlp
+## HDFS基本统计信息
+- hdfs dfsadmin -report
 
